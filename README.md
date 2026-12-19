@@ -6,7 +6,7 @@
 
 ## Overview
 
-TL;DR: please read the [DOC](docs/securable_framework.md). Explore [FIASSE website](https://fiasse.org). Visit [GitHub Discussions](https://github.com/OWASP/FIASSE/discussions) to contribute.
+TL;DR: please read the [DOC](docs/securable_framework.md). Explore [FIASSE website](https://owaspfiasse.org). Visit [GitHub Discussions](https://github.com/OWASP/FIASSE/discussions) to contribute.
 
 This repository contains resources and materials for the OWASP Framework for Integrating Application Security into Software Engineering (FIASSE). FIASSE (pronounced /feiz/ like 'phase') is a vendor-independent framework that promotes a **developer-centric, principled approach** to building **securable** software. It recognizes that security is a dynamic, ongoing process like development. It introduces the Securable Software Engineering Model (SSEM) as a **common design language** that uses established software engineering terms to integrate security into software architecture, design, and engineering by embedding security in the principles that shape the code itself. The framework enables development teams to resiliently add computing value while reducing the probability of material impact from cyber events throughout the code's lifespan.
 
@@ -119,7 +119,7 @@ Further milestones will be developed with the project team. Community input is w
 
 ## Complementary Resources
 
-This repository complements the [FIASSE website](https://fiasse.org).
+This repository complements the [FIASSE website](https://owaspfiasse.org).
 
 The [OWASP FIASSE](https://owasp.org/www-project-fiasse/) project is part of the [OWASP Foundation](https://owasp.org/), a non-profit organization focused on the mission of eliminating insecure software. The OWASP Foundation provides a wealth of resources and frameworks that align with the principles of FIASSE.
 
